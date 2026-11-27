@@ -1,0 +1,8 @@
+{
+  "name": "balennstrong-marketplace",
+  "version": "1.0.0",
+  "description": "BalennStrong Marketplace starter shop",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2"}
+}
